@@ -1,0 +1,6 @@
+{
+  "name": "AI Mod & App Builder",
+  "description": "游戏模组与Android应用双重AI生成平台，支持上下文关联、定制开发、多模型切换、实时流式仿真和ZIP压缩包导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
